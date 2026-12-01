@@ -1,0 +1,216 @@
+[
+  {
+    "id": "g8",
+    "title": "58동 경영대학 북측 보도",
+    "source": "https://www.mapillary.com/app/?pKey=177494748220531&focus=photo",
+    "credit": "filipb · 2022-12-02 · Mapillary · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · 원본 비율을 유지한 WebP 변환",
+    "camera": {
+      "name": "g8",
+      "eye": [
+        139,
+        43.3610064389472,
+        -445
+      ],
+      "look": [
+        136.096937252804,
+        42.09975561575908,
+        -433.35645128468803
+      ]
+    },
+    "more": "https://map.kakao.com/?panoid=1213023961&pan=194.01663208007812&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=489499.0&urlY=1101836.0"
+  },
+  {
+    "id": "wooseok-bus-stop",
+    "title": "223동 우석경제관 앞 버스 정차 구간",
+    "source": "https://www.mapillary.com/app/?pKey=1674595319628601&focus=photo",
+    "credit": "2023-06-24 · West9876 (Mapillary) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · 원본 비율을 유지한 WebP 변환",
+    "camera": {
+      "name": "bus-back",
+      "eye": [
+        337.1,
+        59.971419051585876,
+        -427.3
+      ],
+      "look": [
+        348.1785226053558,
+        59.30051489387475,
+        -422.68845612808235
+      ],
+      "fov": 64,
+      "width": 1100,
+      "height": 825,
+      "pitchDown": 3.2
+    },
+    "more": "https://map.kakao.com/?panoid=1213023884&pan=113.7&tilt=-15.33&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=490072.0&urlY=1101759.0"
+  },
+  {
+    "id": "kyujanggak-forecourt",
+    "title": "103동 규장각 전시실 앞 진입마당",
+    "source": "https://map.snu.ac.kr/web/facility_detail.action?lat_val=37.46226&lon_val=126.95028&convinType=Y&inst_seq=115",
+    "credit": "서울대학교 캠퍼스맵 공식 사진 · 촬영일 미공개",
+    "camera": {
+      "name": "kyu-west",
+      "eye": [
+        -70,
+        35.91192273856234,
+        -79.7
+      ],
+      "look": [
+        -74.3004153945436,
+        37.812536022456776,
+        -68.49703488203357
+      ],
+      "fov": 65,
+      "width": 1200,
+      "height": 675
+    },
+    "more": ""
+  },
+  {
+    "id": "133-west",
+    "title": "130·133동 남측 산책보도와 주차 가장자리",
+    "source": "https://www.mapillary.com/app/?pKey=273335214527279&focus=photo",
+    "credit": "2017-04-11 · thebigtouffe · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · 원본 비율을 유지한 WebP 변환",
+    "camera": {
+      "pos": [
+        43.8,
+        893.5
+      ],
+      "yaw": 278,
+      "pitch": 3.5,
+      "fov": 56,
+      "eye": [
+        43.8,
+        93.97583642711903,
+        893.5
+      ],
+      "look": [
+        31.916783175101152,
+        93.24188498531322,
+        891.8299227884792
+      ],
+      "wgs84": [
+        126.9514957,
+        37.4539194
+      ],
+      "posePrecision": "현장 랜드마크·도로 형태로 추정, 실사진과 게임은 촬영 장비가 다름"
+    },
+    "more": "https://map.kakao.com/?panoid=1212892048&pan=278&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=489221.0&urlY=1098460.0"
+  },
+  {
+    "id": "40-bend",
+    "title": "40동 남동측·나들문 G6 서쪽 굽은길",
+    "source": "https://www.mapillary.com/app/?pKey=136127198440031&focus=photo",
+    "credit": "2017-04-11 · thebigtouffe · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · 원본 비율을 유지한 WebP 변환",
+    "camera": {
+      "pos": [
+        82.8,
+        912.2
+      ],
+      "yaw": 312,
+      "pitch": 3.5,
+      "fov": 56,
+      "eye": [
+        82.8,
+        96.9673183657309,
+        912.2
+      ],
+      "look": [
+        73.88226209427125,
+        96.23336692392509,
+        904.1704327236938
+      ],
+      "wgs84": [
+        126.9519371,
+        37.4537503
+      ],
+      "posePrecision": "현장 랜드마크·도로 형태로 추정, 실사진과 게임은 촬영 장비가 다름"
+    },
+    "more": "https://map.kakao.com/?panoid=1212892054&pan=313&tilt=6&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=489362.0&urlY=1098417.0"
+  },
+  {
+    "id": "310-front",
+    "title": "310동 엔지니어하우스 승하차 진입부",
+    "source": "https://map.snu.ac.kr/api/upload/default/F_BUILD_0000181.jpg",
+    "credit": "서울대학교 캠퍼스맵 공식 사진 · 촬영일 미공개",
+    "camera": {
+      "pos": [
+        37.1,
+        1484.0
+      ],
+      "yaw": 270,
+      "pitch": -8.2,
+      "fov": 39,
+      "eye": [
+        37.1,
+        170.65403907687244,
+        1484
+      ],
+      "look": [
+        25.1,
+        172.38326549292444,
+        1484
+      ],
+      "wgs84": [
+        126.9514199,
+        37.4485791
+      ],
+      "posePrecision": "현장 랜드마크·도로 형태로 추정, 실사진과 게임은 촬영 장비가 다름"
+    },
+    "more": "https://map.kakao.com/?panoid=1212902582&pan=121.4&tilt=9.5&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=489228.0&urlY=1096975.0"
+  },
+  {
+    "id": "920-entrance",
+    "title": "920동 방범센터 진입로",
+    "source": "https://map.snu.ac.kr/api/upload/default/F_BUILD_0000201.jpg",
+    "credit": "서울대학교 캠퍼스맵 공식 사진 · 촬영일 미공개",
+    "camera": {
+      "eye": [
+        694.21,
+        64.20573735487977,
+        -188.3
+      ],
+      "look": [
+        701.0929172362125,
+        66.0205667261192,
+        -198.1298245314679
+      ],
+      "heading": 35,
+      "pitchDown": -8.6,
+      "verticalFov": 43,
+      "resolution": [
+        1200,
+        720
+      ],
+      "alignment": "campus-map photograph; eye and FOV estimated from façade corners"
+    },
+    "more": "https://map.kakao.com/?panoid=1212805436&pan=349.0&tilt=12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=490958.0&urlY=1101155.0"
+  },
+  {
+    "id": "921-entrance",
+    "title": "921동 생활관 체육관 앞 보행로",
+    "source": "https://map.snu.ac.kr/api/upload/default/F_BUILD_0000202.jpg",
+    "credit": "서울대학교 캠퍼스맵 공식 사진 · 촬영일 미공개",
+    "camera": {
+      "eye": [
+        717.9,
+        65.27714379619101,
+        -162.6
+      ],
+      "look": [
+        705.945663622899,
+        67.17775708008544,
+        -161.55413108702808
+      ],
+      "heading": 265,
+      "pitchDown": -9.0,
+      "verticalFov": 53,
+      "resolution": [
+        1200,
+        720
+      ],
+      "alignment": "campus-map photograph; eye and FOV estimated from façade corners"
+    },
+    "more": "https://map.kakao.com/?panoid=1212805438&pan=261.9&tilt=12&zoom=0&map_type=TYPE_MAP&map_attribute=ROADVIEW&urlX=490963.0&urlY=1101131.0"
+  }
+]
